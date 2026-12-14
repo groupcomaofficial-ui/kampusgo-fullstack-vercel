@@ -1,7 +1,7 @@
 {
   "name": "kampusgo-fullstack",
-  "version": 1.0.0,
-  "description": "KampusGo Full-Stack (Frontend + Backend Express + Supabase) siap deploy di Vercel",
+  "version": "1.0.0",
+  "description": "KampusGo Full-Stack di Vercel",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
